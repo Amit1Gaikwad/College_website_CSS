@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+	
+	<title>Student Form</title>
+	
+	<style type="text/css">
+		
+		.img
+{
+	background-image: url(images/Stud.png);
+	background-repeat: no-repeat;
+	background-size: cover;
+
+}
+
+	</style>
+</head>
+<body>
+		<div class="img">
+	
+		<a style="font-size:20px ;" href="home.html">Home</a>&nbsp;&nbsp;&nbsp;	
+		<a style="font-size:20px ;" href="about.html">About </a>&nbsp;&nbsp;&nbsp;
+		<a style="font-size:20px ;" href="Contact.html">Contact</a>&nbsp;&nbsp;&nbsp;
+		<a style="font-size:20px ;" href="Branch.html">Branch</a>&nbsp;&nbsp;&nbsp;
+		<a style="font-size:20px ;" href="Student.html">Student Registration</a>&nbsp;&nbsp;&nbsp;
+		<a style="font-size:20px ;" href="ERP.html">ERP Login</a>&nbsp;&nbsp;&nbsp;
+	<center>
+	<table border="10" cellpadding="8" cellspacing="12" bgcolor="lightblue">
+		
+	<form>
+
+		<center><strong><h3>Student Registration Form</h3></strong></center>
+		<tr>
+
+			<td><label>Name :</label></td>
+			<td><input type = "text" name = "Stud_Name" placeholder="Enter Your Full Name "><br><br></td>
+		</tr>
+		<tr>
+			<td><label>Contact</label></td>
+			<td><input type="text" name="Stud_Contact" placeholder="Enter Your Contact Number"><br><br></td>
+		</tr>
+		<tr>
+			<td><label>Email Id :</label></td>
+			<td><input type="Email" name="Stud_Email" placeholder="Enter Your Email Id"></td>
+		</tr>
+		<tr>
+			<td><label>Address :</label></td>
+			<td><textarea name="Stud_address" style="width: 100%;"></textarea></td>
+		</tr>
+		<tr>
+			<td><label>Gender:</label></td>
+			<td><input type="radio" name="Stud_Gender">Male
+			<input type="radio" name="Stud_Gender">Female</td>
+		</tr>
+		
+
+		<tr>
+			<td><label>City</label></td>
+			<td><select>
+				<option>-------Select City--------</option>
+				<option>Mumbai</option>
+				<option>Pune</option>
+				<option>Nashik</option>
+			</select></td>
+		</tr>
+
+		<tr>
+			<td><label> Languages :</label></td>
+			<td><input type="Checkbox" name="Stud_lang[]">English
+			<input type="Checkbox" name="Stud_lang[]">Hindi
+			<input type="Checkbox" name="Stud_lang[]">Marathi</td>
+		</tr>
+		  <br><br>
+		  <tr>
+		  		<td><label>Enter Your Birthdate -</label></td>
+		  		<td><input type="date" name="Stud_date"></td>
+		  </tr>
+
+		 <tr>
+			<td><label>PassWord:</label></td>
+			<td><input type="PassWord" name="Stud_pass" placeholder="Enter Your PassWord"></td>
+		</tr>
+		
+		<tr>
+			<td><label>Confirm Password:</label></td>
+			<td><input type="password" name="Stud_c_pass" placeholder="Please Enter Your PassWord Again"></td>
+		</tr>
+		
+		<tr>
+			<td><label>Upload Your Photo</label></td>
+			<td><input type="File" name="Stud_Photo"></td>
+		</tr>
+		
+		<tr>
+			<td><input type="button" name="btn_Submit" value="Submit"></td>
+			<td><input type="button" name="btn_Reset" value="Reset"></td>
+		</tr>	
+	</form>
+	</table>
+	</center>
+</div>
+</body>
+</html>
